@@ -170,9 +170,7 @@ static void activate(GtkApplication *app, gpointer user_data)
 
     gtk_stack_add_titled(GTK_STACK(stack), lock_container, "lock", "Lock");
 
-    // ======================================================
-    // 📦 MAIN PAGE
-    // ======================================================
+   
     GtkWidget *main_container = gtk_box_new(GTK_ORIENTATION_VERTICAL, 0);
     gtk_widget_set_halign(main_container, GTK_ALIGN_CENTER);
     gtk_widget_set_valign(main_container, GTK_ALIGN_CENTER);
@@ -192,9 +190,7 @@ static void activate(GtkApplication *app, gpointer user_data)
 
     gtk_stack_add_titled(GTK_STACK(stack), main_container, "main", "Main");
 
-    // ======================================================
-    // ⚙ SETTINGS PAGE
-    // ======================================================
+    
     GtkWidget *settings_container = gtk_box_new(GTK_ORIENTATION_VERTICAL, 0);
     gtk_widget_set_halign(settings_container, GTK_ALIGN_CENTER);
     gtk_widget_set_valign(settings_container, GTK_ALIGN_CENTER);
